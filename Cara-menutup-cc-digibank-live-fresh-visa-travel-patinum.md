@@ -1,0 +1,1 @@
+Berikut cara paling mudah menutup kartu kredit Bank DBS. Hubungi DBSI Nomor Whats/App ✅(62)O813-17O8-343) atau Live Chat 24 jam, Via Whats/App digibank ✅(62)O813-17O8-343), Melalui aplikasi DBS Credit Card Mobile pada Menu Penutupan (Dihapus Block Card /Blokir Kartu - Pilih (Pusat Bantuan)✅.
